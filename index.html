@@ -266,6 +266,75 @@ footer .drift{margin-top:0}
 .topics a.start{background:var(--sun-l);border-color:var(--gold)}
 .topics a.start i{background:var(--pine)}
 .big{font-size:clamp(44px,8vw,64px)}
+/* Week 17 glow-up: Culture Corner + Counselor's Corner */
+.door-hero{position:relative;overflow:hidden;display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:center;background:radial-gradient(80% 120% at 100% 0%,rgba(226,28,36,.45),transparent 60%),linear-gradient(160deg,#0B271C,#123A2B 60%,#1d5a40);color:#fff;border-radius:24px;padding:26px 28px;margin:6px 0 16px;box-shadow:0 18px 40px -24px rgba(11,39,28,.8)}
+.door-hero svg.door{width:190px;height:auto;position:relative;z-index:1}
+.door-hero .tagline{color:var(--gold)}
+.door-hero h3{color:#fff;font-size:clamp(28px,4.6vw,38px);font-weight:900;margin:6px 0 8px}
+.door-hero p{color:#e8f0ea;margin:0 0 12px}
+.door-hero .flake{position:absolute;color:rgba(255,255,255,.18);font-size:60px;line-height:1}
+.prize-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.prize-row span{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1.5px solid rgba(242,183,5,.7);border-radius:999px;padding:6px 14px;font:800 14px var(--b);color:#fff}
+.prize-row span b{color:var(--gold);font-weight:900}
+@media(max-width:600px){.door-hero{grid-template-columns:1fr;padding:22px}.door-hero svg.door{width:130px}}
+.path3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 26px;counter-reset:p}
+.path3>div{position:relative;background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px 16px 14px;text-align:center}
+.path3>div:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;width:12px;height:3px;background:var(--gold)}
+.path3 svg{width:46px;height:46px;display:block;margin:0 auto 6px}
+.path3 small{display:block;font:800 11.5px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.path3 b{display:block;font:900 19px/1.15 var(--h);margin:2px 0}
+.path3 span{display:block;font-size:13.5px;color:var(--soft);line-height:1.4}
+.path3 .win{background:linear-gradient(135deg,#FFF6DC,#FFE9A8);border-color:var(--gold)}
+@media(max-width:600px){.path3{grid-template-columns:1fr}.path3>div:not(:last-child)::after{right:50%;top:auto;bottom:-12px;width:3px;height:12px}}
+.calm12{background:linear-gradient(180deg,#EAF3F8,#fff);border:2px solid var(--ice);border-radius:24px;padding:22px 22px 18px;margin:0 0 26px}
+.calm12-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-bottom:14px}
+.calm12-hd h3{margin:0;font-size:clamp(24px,4vw,30px);font-weight:900}
+.calm12-hd h3 em{font-style:normal;color:var(--red)}
+.rule{display:inline-flex;align-items:center;gap:8px;background:var(--pine);color:#fff;border-radius:999px;padding:7px 15px;font:800 13.5px var(--b)}
+.rule b{color:var(--gold);font:900 18px var(--h)}
+.bulbs{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(12,1fr);gap:6px}
+.bulbs li{text-align:center}
+.bulbs i{display:block;width:100%;max-width:40px;aspect-ratio:3/4;margin:0 auto 4px;border-radius:50% 50% 46% 46%;position:relative;box-shadow:inset -4px -6px 0 rgba(0,0,0,.12)}
+.bulbs i::before{content:"";position:absolute;top:-6px;left:50%;width:42%;height:8px;margin-left:-21%;background:#3a4a40;border-radius:2px}
+.bulbs i::after{content:"";position:absolute;top:18%;left:22%;width:22%;height:28%;border-radius:50%;background:rgba(255,255,255,.55)}
+.bulbs li:nth-child(4n+1) i{background:#E21C24}.bulbs li:nth-child(4n+2) i{background:#F2B705}.bulbs li:nth-child(4n+3) i{background:#2FA36B}.bulbs li:nth-child(4n) i{background:#3D8BD8}
+.bulbs li.last i{box-shadow:0 0 0 4px #FFE9A8,0 0 22px 6px rgba(242,183,5,.75),inset -4px -6px 0 rgba(0,0,0,.12)}
+.bulbs small{display:block;font:800 11px/1.2 var(--b);color:var(--soft)}
+.bulbs small b{display:block;font:900 15px var(--h);color:var(--ink)}
+@media(max-width:600px){.bulbs{grid-template-columns:repeat(6,1fr);row-gap:12px}}
+.calm12 p{margin:0;font-size:15.5px}
+.tags{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:8px 0 26px}
+@media(max-width:600px){.tags{grid-template-columns:1fr}}
+.tag{position:relative;display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:12px 22px 22px 12px;padding:16px 18px 16px 30px;box-shadow:0 10px 24px -20px rgba(60,30,10,.7)}
+.tag::before{content:"";position:absolute;left:10px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--page);border:2px solid var(--line)}
+.tag:nth-child(1){border-color:#F2B705}.tag:nth-child(2){border-color:#2FA36B}.tag:nth-child(3){border-color:#3D8BD8}.tag:nth-child(4){border-color:#E21C24}
+.tag svg{width:52px;height:52px}
+.tag b{display:block;font:900 18px/1.2 var(--h);margin-bottom:3px}
+.tag span{display:block;font-size:14.5px;color:var(--soft);line-height:1.45}
+.court{display:grid;grid-template-columns:86px 1fr;gap:18px;align-items:center;background:linear-gradient(135deg,#E8742A,#C9541A);color:#fff;border-radius:20px;padding:18px 22px;margin:0 0 18px}
+.court svg{width:86px;height:86px}
+.court small{display:block;font:800 11.5px var(--b);letter-spacing:.12em;text-transform:uppercase;color:#FFE9A8}
+.court b{display:block;font:900 22px/1.15 var(--h);margin:2px 0 4px}
+.court p{margin:0;color:#fff4ea;font-size:15px}
+.court .vs{display:inline-block;margin-top:8px;background:rgba(0,0,0,.2);border-radius:999px;padding:3px 12px;font:700 13px var(--b)}
+@media(max-width:520px){.court{grid-template-columns:1fr}.court svg{width:64px;height:64px}}
+.tokens{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 24px}
+@media(max-width:600px){.tokens{grid-template-columns:repeat(2,1fr)}}
+.tokens>div{position:relative;background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 12px 14px;text-align:center;transition:transform .12s}
+.tokens>div:hover{transform:translateY(-2px) rotate(-1deg)}
+.tokens .coin{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff,var(--sun-l) 55%,var(--sun));border:3px solid var(--gold)}
+.tokens .coin svg{width:46px;height:46px}
+.tokens .plus{position:absolute;top:10px;right:10px;background:#1E8A4C;color:#fff;font:900 13px var(--h);border-radius:999px;padding:3px 9px;box-shadow:0 2px 0 #14633a}
+.tokens b{display:block;font:800 15px/1.25 var(--h)}
+.scholars{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;background:linear-gradient(135deg,#2A2421,#4a2a1e);color:#fff;border-radius:22px;padding:22px 24px;margin:8px 0 22px;position:relative;overflow:hidden}
+.scholars svg{width:120px;height:auto}
+.scholars small{display:block;font:800 11.5px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.scholars h3{color:#fff;margin:4px 0 8px;font-size:clamp(22px,3.6vw,28px);font-weight:900}
+.scholars p{margin:0 0 10px;color:#efe7e2;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 12px;font:700 13px var(--b)}
+@media(max-width:560px){.scholars{grid-template-columns:1fr}.scholars svg{width:84px}}
+@media(prefers-reduced-motion:reduce){.tokens>div{transition:none}}
 </style>
 </head>
 <body>
@@ -310,36 +379,56 @@ footer .drift{margin-top:0}
 <section id="culture-corner"><div class="in">
 <div class="eyebrow">Culture Corner</div>
 <h2>Doors, cheers and twelve calm days</h2>
-<div class="feat">
-<svg viewBox="0 0 200 210" aria-hidden="true">
-<rect x="34" y="14" width="132" height="190" rx="10" fill="#B5141B"/>
-<rect x="48" y="30" width="104" height="160" rx="6" fill="#E21C24"/>
-<rect x="60" y="44" width="34" height="50" rx="4" fill="#B5141B"/><rect x="106" y="44" width="34" height="50" rx="4" fill="#B5141B"/>
-<rect x="60" y="126" width="34" height="50" rx="4" fill="#B5141B"/><rect x="106" y="126" width="34" height="50" rx="4" fill="#B5141B"/>
-<circle cx="100" cy="98" r="30" fill="none" stroke="#2E8B57" stroke-width="12"/>
-<circle cx="80" cy="84" r="4" fill="#F2B705"/><circle cx="120" cy="86" r="4" fill="#fff"/><circle cx="88" cy="122" r="4" fill="#fff"/><circle cx="118" cy="118" r="4" fill="#F2B705"/>
-<path d="M88 64l12 10 12-10-4 16h-16z" fill="#F2B705" stroke="#C48F00" stroke-width="2"/>
-<circle cx="140" cy="112" r="5" fill="#F2B705"/>
-<path d="M34 14h132" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
-<path d="M44 18v10M64 18v14M84 18v8M116 18v12M136 18v8M156 18v14" stroke="#CFE3EE" stroke-width="4" stroke-linecap="round"/>
+<div class="door-hero">
+<span class="flake" style="top:8px;right:22px" aria-hidden="true">&#10052;</span><span class="flake" style="bottom:-8px;right:38%;font-size:44px" aria-hidden="true">&#10052;</span>
+<svg class="door" viewBox="0 0 200 230" aria-hidden="true">
+<path d="M24 60a76 76 0 0 1 152 0v162H24z" fill="#E8D3B0"/>
+<path d="M40 64a60 60 0 0 1 120 0z" fill="#16343F"/><path d="M100 4v60M52 40l48 24 48-24" stroke="#C9AC80" stroke-width="5" fill="none"/>
+<rect x="40" y="64" width="120" height="158" rx="4" fill="#B5141B"/>
+<rect x="52" y="76" width="44" height="58" rx="4" fill="#9A1016"/><rect x="104" y="76" width="44" height="58" rx="4" fill="#9A1016"/>
+<rect x="52" y="160" width="44" height="54" rx="4" fill="#9A1016"/><rect x="104" y="160" width="44" height="54" rx="4" fill="#9A1016"/>
+<circle cx="100" cy="122" r="30" fill="none" stroke="#2E8B57" stroke-width="13"/>
+<circle cx="80" cy="110" r="4" fill="#F2B705"/><circle cx="121" cy="112" r="4" fill="#fff"/><circle cx="86" cy="143" r="4" fill="#fff"/><circle cx="117" cy="140" r="4" fill="#F2B705"/><circle cx="100" cy="94" r="3.5" fill="#E21C24"/>
+<path d="M86 88l14 10 14-10-5 16h-18z" fill="#F2B705" stroke="#C48F00" stroke-width="2"/>
+<circle cx="146" cy="150" r="5" fill="#F2B705"/>
+<path d="M22 60h156" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M34 62v12M56 62v18M80 62v9M120 62v14M144 62v10M166 62v16" stroke="#CFE3EE" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="100" cy="224" rx="88" ry="7" fill="#fff" opacity=".85"/>
 </svg>
-<div><div class="tagline">Holiday Door Decoration Contest</div><h3 style="margin-top:6px">Stand out. Win big.</h3><p>Pick a theme or collage it; how each door is decorated is up to the class. Student Council and staff vote for their favorites. There are two winners, one elementary and one middle school, and each wins a pizza or wings party the first week back from winter break.</p><p class="muted" style="margin:0">Some supplies are provided. Connect with Mr. Ornelas about materials.</p></div></div>
-<div class="when">
-<div><b>Now through Dec 16</b><span>Doors go up. Student Council walks the halls to vote.</span></div>
-<div><b>Wed 12/16</b><span>Final vote count.</span></div>
-<div><b>Thu 12/17</b><span>Winners announced on Morning Announcements.</span></div>
+<div>
+<div class="tagline">Holiday Door Decoration Contest</div>
+<h3>Stand out. Win big.</h3>
+<p>Pick a theme or collage it; how each door is decorated is up to the class. Student Council and staff vote for their favorites.</p>
+<div class="prize-row"><span>&#127942; <b>2</b> winners: one elementary, one middle school</span><span>&#127829; Pizza or wings party the first week back</span></div>
 </div>
-<h3>Twelve calm days to winter break</h3>
-<p>A student celebration closes out the semester: students with no more than two Restorative Room visits through Thursday, December 17 earn a spot. It pairs with this week’s Morning Meeting. Notice the spark, cool down first, and make the strong choice. Name it out loud when students do.</p>
-<h3>Shout-outs</h3>
-<ul class="plain">
-<li><b>Mr. Ferguson</b> for instruction so clear that a student in a hard moment could still explain exactly what the math lesson was about.</li>
-<li><b>Everyone who welcomed guest students on Friday</b> and stepped into different roles to keep the day running.</li>
-<li><b>The second, third and fifth grade teams</b> for a steady first week in new rooms and new schedules.</li>
-<li><b>Mr. Mullett’s seventh graders</b> for the highest attendance in the building last week, 98.10%.</li>
+</div>
+<div class="path3">
+<div><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M8 38 30 16l6 6-22 22H8z" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 16l4-4a4 4 0 0 1 6 6l-4 4" fill="#E21C24" stroke="#2A2421" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="#F2B705"/><circle cx="38" cy="36" r="2.5" fill="#2FA36B"/></svg><small>Now through Dec 16</small><b>Decorate</b><span>Some supplies are provided. Connect with Mr. Ornelas about materials.</span></div>
+<div><svg viewBox="0 0 46 46" aria-hidden="true"><rect x="8" y="20" width="30" height="20" rx="3" fill="#EAF3F8" stroke="#2A2421" stroke-width="2.5"/><path d="M14 20V8h18v12" fill="#fff" stroke="#2A2421" stroke-width="2.5"/><path d="M18 14l3 3 6-6" stroke="#1E8A4C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 28h18" stroke="#2A2421" stroke-width="2.5" stroke-linecap="round"/></svg><small>Wed 12/16</small><b>Final vote count</b><span>Student Council and staff votes are tallied.</span></div>
+<div class="win"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M14 6h18v10a9 9 0 0 1-18 0z" fill="#F2B705" stroke="#2A2421" stroke-width="2.5"/><path d="M14 9H8a6 6 0 0 0 6 7M32 9h6a6 6 0 0 1-6 7M23 25v8M15 40h16M17 33h12v7H17z" stroke="#2A2421" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M23 10l1.5 3 3.3.4-2.4 2.3.6 3.3-3-1.6-3 1.6.6-3.3-2.4-2.3 3.3-.4z" fill="#fff"/></svg><small>Thu 12/17</small><b>Winners announced</b><span>On Morning Announcements.</span></div>
+</div>
+
+<div class="calm12">
+<div class="calm12-hd"><h3>Twelve <em>calm</em> days to winter break</h3><span class="rule">No more than <b>2</b> Restorative visits</span></div>
+<ul class="bulbs" aria-label="The twelve school days from December 2 to December 17">
+<li><i></i><small>Wed<b>2</b></small></li><li><i></i><small>Thu<b>3</b></small></li><li><i></i><small>Fri<b>4</b></small></li><li><i></i><small>Mon<b>7</b></small></li><li><i></i><small>Tue<b>8</b></small></li><li><i></i><small>Wed<b>9</b></small></li><li><i></i><small>Thu<b>10</b></small></li><li><i></i><small>Fri<b>11</b></small></li><li><i></i><small>Mon<b>14</b></small></li><li><i></i><small>Tue<b>15</b></small></li><li><i></i><small>Wed<b>16</b></small></li><li class="last"><i></i><small>Thu<b>17</b></small></li>
 </ul>
-<p><b>Lady Cardinals basketball:</b> athletic forms are available from Ms. Shelton in Room 238. The open practice date will be announced separately. <b>Boys’ basketball</b> hosts Irvington on Tuesday.</p>
-<p><b>Special Education Office Hours</b> with Whitney White, Director of Special Education: Tuesdays and Thursdays, 2:30–3:15 p.m. Bring a question, an assignment, or a concern.</p>
+<p>A student celebration closes out the semester. Students with no more than two Restorative Room visits through Thursday, December 17 earn a spot. It pairs with this week’s Morning Meeting: notice the spark, cool down first, make the strong choice. Name it out loud when students do.</p>
+</div>
+
+<h3>Shout-outs</h3>
+<div class="tags">
+<div class="tag"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="10" width="40" height="28" rx="4" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5"/><path d="M14 20h8M18 16v8M30 20h8M14 30l4 0M30 30h8" stroke="#E21C24" stroke-width="3" stroke-linecap="round"/><path d="M20 44h12M26 38v6" stroke="#2A2421" stroke-width="2.5" stroke-linecap="round"/></svg><div><b>Mr. Ferguson</b><span>Instruction so clear that a student in a hard moment could still explain exactly what the math lesson was about.</span></div></div>
+<div class="tag"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M8 30c6-2 10 0 14 4l6-2c3-1 5 2 3 4l-10 6c-4 2-9 2-13-1z" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5" stroke-linejoin="round"/><path d="M26 22c-6-4-10-7-10-11a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-4 7-10 11z" fill="#2FA36B"/></svg><div><b>Friday’s welcome team</b><span>Everyone who welcomed guest students and stepped into different roles to keep the day running.</span></div></div>
+<div class="tag"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="12" width="36" height="30" rx="3" fill="#EAF3F8" stroke="#2A2421" stroke-width="2.5"/><path d="M8 20h36" stroke="#2A2421" stroke-width="2.5"/><path d="M16 8v8M36 8v8" stroke="#2A2421" stroke-width="2.5" stroke-linecap="round"/><path d="M17 30l5 5 12-11" stroke="#3D8BD8" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Second, third and fifth grade teams</b><span>A steady first week in new rooms and new schedules.</span></div></div>
+<div class="tag"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 4l6.4 13 14.3 2.1-10.4 10.1 2.5 14.2L26 36.7 13.2 43.4l2.5-14.2L5.3 19.1 19.6 17z" fill="#F2B705" stroke="#2A2421" stroke-width="2.5" stroke-linejoin="round"/><text x="26" y="30" text-anchor="middle" font-family="Nunito,Inter,sans-serif" font-weight="900" font-size="11" fill="#2A2421">7</text></svg><div><b>Mr. Mullett’s seventh graders</b><span>Highest attendance in the building last week: 98.10%.</span></div></div>
+</div>
+
+<div class="court">
+<svg viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="43" r="38" fill="#F28C38" stroke="#2A2421" stroke-width="3"/><path d="M5 43h76M43 5v76M15 17c14 12 14 40 0 52M71 17c-14 12-14 40 0 52" stroke="#2A2421" stroke-width="3" fill="none"/></svg>
+<div><small>Lady Cardinals basketball</small><b>Forms are out. Room 238.</b><p>Athletic forms are available from Ms. Shelton. The open practice date will be announced separately.</p><span class="vs">Boys’ basketball hosts Irvington · Tue 12/8</span></div>
+</div>
+<p class="muted"><b>Special Education Office Hours</b> with Whitney White, Director of Special Education: Tuesdays and Thursdays, 2:30–3:15 p.m. Bring a question, an assignment, or a concern.</p>
 </div></section>
 
 <!-- COUNSELOR'S CORNER -->
@@ -361,13 +450,17 @@ footer .drift{margin-top:0}
 </div>
 </div>
 <h3>Cool-down moves worth a point</h3>
-<div class="small">
-<div><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M10 26c6-8 12-8 16 0s10 8 16 0" stroke="#3D8BD8" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M10 36c6-8 12-8 16 0s10 8 16 0" stroke="#2A2421" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"/><circle cx="26" cy="14" r="5" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5"/></svg><b>Taking a breath before answering</b></div>
-<div><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="20" cy="10" r="5" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5"/><path d="M20 16v14l-6 12M20 30l8 12M20 22l10 4" stroke="#2A2421" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M34 18h12M40 12l6 6-6 6" stroke="#2FA36B" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Walking away from a conflict</b></div>
-<div><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M8 12h36v22H24l-10 8v-8H8z" fill="#FFE9A8" stroke="#2A2421" stroke-width="3" stroke-linejoin="round"/><text x="26" y="28" text-anchor="middle" font-family="Nunito,Inter,sans-serif" font-weight="900" font-size="12" fill="#E21C24">I feel</text></svg><b>Using an I-statement</b></div>
-<div><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="10" y="14" width="32" height="26" rx="4" fill="#EAF3F8" stroke="#2A2421" stroke-width="3"/><path d="M18 14v-4M34 14v-4M16 26h20" stroke="#2A2421" stroke-width="3" stroke-linecap="round"/><path d="M22 32h8" stroke="#2FA36B" stroke-width="3" stroke-linecap="round"/></svg><b>Asking for a break</b></div>
-<div><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M20 44V18a4 4 0 0 1 8 0v10M28 26a4 4 0 0 1 8 0v8c0 6-4 10-10 10h-2c-4 0-6-2-8-5l-4-7a3 3 0 0 1 5-3l3 4" fill="#FFE9A8" stroke="#2A2421" stroke-width="3" stroke-linejoin="round"/></svg><b>Getting an adult instead of joining in</b></div>
-<div><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 44c-10-8-18-14-18-23a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 9-8 15-18 23z" fill="#E21C24"/></svg><b>Keeping hands safe when upset</b></div>
+<div class="tokens">
+<div><span class="plus">+1</span><div class="coin"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M8 22c6-8 12-8 18 0s12 8 18 0" stroke="#3D8BD8" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M8 32c6-8 12-8 18 0s12 8 18 0" stroke="#3D8BD8" stroke-width="4" fill="none" stroke-linecap="round" opacity=".5"/></svg></div><b>Taking a breath before answering</b></div>
+<div><span class="plus">+1</span><div class="coin"><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="20" cy="10" r="5" fill="#fff" stroke="#2A2421" stroke-width="2.5"/><path d="M20 16v14l-6 12M20 30l8 12M20 22l10 4" stroke="#2A2421" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M34 18h12M40 12l6 6-6 6" stroke="#1E8A4C" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>Walking away from a conflict</b></div>
+<div><span class="plus">+1</span><div class="coin"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M6 12h40v24H24l-10 8v-8H6z" fill="#fff" stroke="#2A2421" stroke-width="3" stroke-linejoin="round"/><text x="26" y="29" text-anchor="middle" font-family="Nunito,Inter,sans-serif" font-weight="900" font-size="12" fill="#E21C24">I feel</text></svg></div><b>Using an I-statement</b></div>
+<div><span class="plus">+1</span><div class="coin"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="10" y="14" width="32" height="26" rx="4" fill="#fff" stroke="#2A2421" stroke-width="3"/><path d="M18 14v-4M34 14v-4M16 24h20" stroke="#2A2421" stroke-width="3" stroke-linecap="round"/><path d="M20 32h12" stroke="#1E8A4C" stroke-width="3.5" stroke-linecap="round"/></svg></div><b>Asking for a break</b></div>
+<div><span class="plus">+1</span><div class="coin"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M20 44V18a4 4 0 0 1 8 0v10M28 26a4 4 0 0 1 8 0v8c0 6-4 10-10 10h-2c-4 0-6-2-8-5l-4-7a3 3 0 0 1 5-3l3 4" fill="#fff" stroke="#2A2421" stroke-width="3" stroke-linejoin="round"/></svg></div><b>Getting an adult instead of joining in</b></div>
+<div><span class="plus">+1</span><div class="coin"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 44c-10-8-18-14-18-23a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 9-8 15-18 23z" fill="#E21C24"/></svg></div><b>Keeping hands safe when upset</b></div>
+</div>
+<div class="scholars">
+<svg viewBox="0 0 120 110" aria-hidden="true"><path d="M60 14 6 40l54 26 54-26z" fill="#F2B705" stroke="#FFE9A8" stroke-width="2.5" stroke-linejoin="round"/><path d="M26 50v22c18 14 50 14 68 0V50L60 66z" fill="#fff" stroke="#FFE9A8" stroke-width="2.5" stroke-linejoin="round"/><path d="M106 44v30" stroke="#E21C24" stroke-width="4" stroke-linecap="round"/><circle cx="106" cy="78" r="6" fill="#E21C24"/><circle cx="16" cy="88" r="4" fill="#E8742A"/><circle cx="96" cy="100" r="3" fill="#2FA36B"/><path d="M14 16l2 4 4 1-4 2-2 4-2-4-4-2 4-1z" fill="#FFE9A8"/></svg>
+<div><small>Grade 8 · Counseling team</small><h3>21st Century Scholars is coming to the cafeteria</h3><p>A program partner will meet all eighth graders during enrichment to explain the program and help each student enroll on the spot.</p><div class="chips"><span>All eighth graders</span><span>During enrichment</span><span>Date set by Ms. Flores with the grade 8 team</span></div></div>
 </div>
 <h3>Friday Hallway Hollers</h3>
 <div class="prizes">
@@ -377,7 +470,6 @@ footer .drift{margin-top:0}
 <div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40V20M14 40V14M24 40V8M34 40V14M42 40V20" stroke="#E8742A" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="8" r="3" fill="#E21C24"/></svg><b>The hallway cheers</b><span>Classes step out when the music plays</span></div>
 </div>
 <div class="coming">
-<div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8 4 18l20 10 20-10z" fill="#2A2421"/><path d="M12 22v10c6 5 18 5 24 0V22" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5"/><path d="M42 18v12" stroke="#E21C24" stroke-width="3" stroke-linecap="round"/><circle cx="42" cy="32" r="3" fill="#E21C24"/></svg><p><b>21st Century Scholars, grade 8.</b> A program partner will meet all eighth graders in the cafeteria during enrichment to explain the program and help them enroll. Ms. Flores is setting the date with the eighth grade team.</p></div>
 <div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12c6-3 12-3 18 1 6-4 12-4 18-1v26c-6-3-12-3-18 1-6-4-12-4-18-1z" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 13v26" stroke="#2A2421" stroke-width="2.5"/></svg><p><b>Mentor Readers.</b> Middle schoolers who buy this LiveSchool reward read with a K–3 class. K–3 teachers can send Ms. Kern a day and time.</p></div>
 <div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6 17-15 21C15 39 9 32 9 22V11z" fill="#FDECEA" stroke="#2A2421" stroke-width="2.5" stroke-linejoin="round"/><path d="M17 23l5 5 9-10" stroke="#E21C24" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><p><b>Body Safety lessons.</b> Planned as virtual sessions on January 25 and 26.</p></div>
 </div>
