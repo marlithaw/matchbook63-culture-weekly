@@ -335,6 +335,36 @@ footer .drift{margin-top:0}
 .chips span{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 12px;font:700 13px var(--b)}
 @media(max-width:560px){.scholars{grid-template-columns:1fr}.scholars svg{width:84px}}
 @media(prefers-reduced-motion:reduce){.tokens>div{transition:none}}
+/* LiveSchool streamline + culture meeting strip */
+.onehome{background:linear-gradient(135deg,#123A2B,#0B271C);color:#fff;border-radius:24px;padding:24px 24px 20px;margin:4px 0 24px;position:relative;overflow:hidden}
+.onehome small.k{display:block;font:800 11.5px var(--b);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.onehome h3{color:#fff;margin:4px 0 8px;font-size:clamp(24px,4vw,32px);font-weight:900}
+.onehome>p{color:#e3eee7;margin:0 0 16px;max-width:60ch}
+.funnel{display:grid;grid-template-columns:1fr 56px 200px;gap:12px;align-items:center;margin-bottom:16px}
+.funnel ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.funnel li{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1.5px dashed rgba(255,255,255,.35);border-radius:12px;padding:8px 12px;font:700 14.5px var(--b)}
+.funnel li svg{width:26px;height:26px;flex:none}
+.funnel .arrow svg{width:56px;height:56px}
+.hub{background:#fff;color:var(--ink);border-radius:20px;padding:18px 14px;text-align:center;box-shadow:0 0 0 5px rgba(242,183,5,.6),0 14px 30px -14px rgba(0,0,0,.6)}
+.hub svg{width:54px;height:54px;display:block;margin:0 auto 6px}
+.hub b{display:block;font:900 22px var(--h)}
+.hub span{display:block;font-size:13px;color:var(--soft)}
+@media(max-width:620px){.funnel{grid-template-columns:1fr}.funnel .arrow{transform:rotate(90deg);justify-self:center}}
+.now-next{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.now-next>div{background:rgba(255,255,255,.08);border-radius:14px;padding:12px 14px}
+.now-next b{display:block;font:800 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.now-next p{margin:0;font-size:14.5px;color:#eef4f0}
+@media(max-width:560px){.now-next{grid-template-columns:1fr}}
+.cmeet{background:linear-gradient(135deg,#FFF6DC,#FFE9D6);border:2px solid var(--gold);border-radius:22px;padding:18px 20px;margin:6px 0 22px}
+.cmeet-hd{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.cmeet-hd svg{width:44px;height:44px;flex:none}
+.cmeet-hd h3{margin:0;font-size:22px}
+.cmeet-hd span{display:block;font-size:13.5px;color:var(--soft)}
+.cm-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.cm-cards>div{background:#fff;border-radius:14px;padding:12px 14px;border-left:6px solid var(--red)}
+.cm-cards small{display:block;font:800 11.5px var(--b);letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.cm-cards b{display:block;font:900 19px/1.15 var(--h);margin:2px 0}
+.cm-cards span{display:block;font-size:13.5px;color:var(--soft)}
 </style>
 </head>
 <body>
@@ -554,6 +584,25 @@ footer .drift{margin-top:0}
 <div class="eyebrow">LiveSchool</div>
 <h2>Catch the calm</h2>
 <p class="lede">LiveSchool is the foundation of Tier 1 support. The campus goal is five positive points for every correction. This week the easiest points to give are the calm ones: a breath, a walk-away, a kind word. The students on a DBRC need them most.</p>
+<div class="onehome">
+<small class="k">Streamlining our systems</small>
+<h3>One home for behavior: LiveSchool</h3>
+<p>Teachers should not need five tools to tell one student’s story. After winter break, the plan is for LiveSchool to become the single place where behavior lives: points, notes and the daily record. The leadership team is mapping each job teachers do today to see what LiveSchool already handles, so nothing gets lost in the move.</p>
+<div class="funnel">
+<ul>
+<li><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="3" width="20" height="20" rx="4" fill="#F2B705"/><path d="M8 13l3 3 7-7" stroke="#2A2421" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>DBRC daily ratings</li>
+<li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7 21V9a3 3 0 0 1 6 0v5M13 12a3 3 0 0 1 6 0v4c0 3-2 5-5 5h-2c-2 0-3-1-4-2" fill="#FFE9A8" stroke="#fff" stroke-width="2"/></svg>Tap In and Restorative requests</li>
+<li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 6h18v12H12l-5 4v-4H4z" fill="#3D8BD8" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>Parent follow-up notes</li>
+<li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L13 17.4l-5.6 3 1.1-6.3L3.9 9.7l6.3-.9z" fill="#2FA36B"/></svg>Positive points and the 5 : 1 balance</li>
+</ul>
+<div class="arrow"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 28h38M32 14l14 14-14 14" stroke="#F2B705" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="hub"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="M8 26 27 9l19 17v19H8z" fill="#FFE9A8" stroke="#2A2421" stroke-width="3" stroke-linejoin="round"/><rect x="21" y="31" width="12" height="14" rx="2" fill="#E21C24"/><path d="M27 15l1.8 3.7 4 .6-2.9 2.8.7 4L27 24.2l-3.6 1.9.7-4-2.9-2.8 4-.6z" fill="#F2B705"/></svg><b>LiveSchool</b><span>One login. One record.</span></div>
+</div>
+<div class="now-next">
+<div><b>This week</b><p>Nothing changes yet. Keep rating DBRC students in Emergent Tree, use the Restorative form for referrals, and keep giving LiveSchool points.</p></div>
+<div><b>Before break</b><p>Staff hear exactly what moves into LiveSchool, what goes away, and how training will work.</p></div>
+</div>
+</div>
 <div class="pbis">
 <h3 class="pbis-h">Positive points for every correction</h3>
 <div class="pbis-k">LiveSchool export update · November 2–December 1</div>
@@ -591,14 +640,21 @@ footer .drift{margin-top:0}
 <section id="looking-ahead"><div class="in">
 <div class="eyebrow">Looking Ahead</div>
 <h2>December 7–11</h2>
-<p>A full five-day week. Two grade-team culture meetings on Monday, a fifth grade field trip on Tuesday, and Morning Meeting on strong feelings and safe choices all week.</p>
+<p>A full five-day week. Two grade-team culture meetings on Monday, a fifth grade field trip on Wednesday, and Morning Meeting on strong feelings and safe choices all week.</p>
 <ul class="agenda">
 <li><div class="d"><small>Mon</small>7</div><div><span class="sp">Grade-team culture meetings</span><b>Eighth grade, 8:55 · Sixth grade, 1:25</b><p>Morning Meeting: Notice the Spark.</p></div></li>
-<li><div class="d"><small>Tue</small>8</div><div><span class="sp">Field trip</span><b>Fifth grade: Kids Explore Robotics</b><p>Boys’ basketball hosts Irvington.</p></div></li>
-<li><div class="d"><small>Wed</small>9</div><div><span class="sp">Leadership</span><b>Culture Leadership Meeting, 8:30</b><p>Girls in Training meets at 2:30.</p></div></li>
-<li><div class="d"><small>Thu</small>10</div><div><span class="sp">Field trip</span><b>Girls in Training trip, 10:00–1:30</b><p>Morning Meeting: Safe Hands, Strong Choices.</p></div></li>
+<li><div class="d"><small>Tue</small>8</div><div><span class="sp">Game day</span><b>Boys’ basketball hosts Irvington</b><p>Morning Meeting: Cool Down First.</p></div></li>
+<li><div class="d"><small>Wed</small>9</div><div><span class="sp">Field trip</span><b>Fifth grade: Kids Explore Robotics, 8:45–11:45</b><p>Culture Leadership Meeting, 8:30. Girls in Training meets at 2:30.</p></div></li>
+<li><div class="d"><small>Thu</small>10</div><div><span class="sp">Field trip</span><b>Girls in Training trip, 10:00–1:30</b><p>The clinic is closed 12:45–2:15. Morning Meeting: Safe Hands, Strong Choices.</p></div></li>
 <li><div class="d"><small>Fri</small>11</div><div><span class="sp">Celebration</span><b>Friday Wonder, Cypher and Hallway Hollers</b><p>Morning Spark: why staying calm takes real strength.</p></div></li>
 </ul>
+<div class="cmeet">
+<div class="cmeet-hd"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="14" cy="14" r="6" fill="#E21C24"/><circle cx="30" cy="14" r="6" fill="#F2B705"/><circle cx="22" cy="28" r="6" fill="#2FA36B"/><path d="M4 42c2-8 8-11 10-11M40 42c-2-8-8-11-10-11M12 44c1-6 5-9 10-9s9 3 10 9" stroke="#2A2421" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><div><h3>Grade-team culture meetings this week</h3><span>Every grade team’s meeting is listed here the week it happens.</span></div></div>
+<div class="cm-cards">
+<div><small>Mon 12/7 · 8:55</small><b>Eighth grade</b><span>Grade-team culture meeting</span></div>
+<div><small>Mon 12/7 · 1:25</small><b>Sixth grade</b><span>Grade-team culture meeting</span></div>
+</div>
+</div>
 <h3>Grade-team culture meetings in December</h3>
 <table class="sched">
 <tr><td>Mon Dec 7</td><td>Eighth grade, 8:55 · Sixth grade, 1:25</td></tr>
@@ -609,9 +665,10 @@ footer .drift{margin-top:0}
 </table>
 <h3>December and beyond</h3>
 <table class="sched">
-<tr><td>Week of Dec 14</td><td>Winter Spirit Week. Themes are shared once the family flyer is final.</td></tr>
+<tr><td>Dec 11</td><td>Mr. Ornelas follows up on Toys for Tots nominations. <a href="https://forms.gle/2QJrWf48o9vRV1M8A">Nominate a student</a>.</td></tr>
+<tr><td>Dec 14–17</td><td>Winter Spirit Week. Themes are shared once the family flyer is final.</td></tr>
 <tr><td>Dec 16</td><td>Door contest final vote count.</td></tr>
-<tr><td>Dec 17</td><td>Door contest winners on Morning Announcements. Twelve calm days celebration. Winter Celebration, 5:00 p.m.</td></tr>
+<tr><td>Dec 17</td><td>Door contest winners on Morning Announcements. Twelve calm days celebration. Quarter 2 grades finalized. Winter Celebration, 5:00–6:30 p.m., required for all staff.</td></tr>
 <tr><td>Dec 18</td><td>All-staff PD. No classes for students.</td></tr>
 <tr><td>Dec 19</td><td>Toys for Tots, 10:00 a.m.</td></tr>
 <tr><td>Jan 25–26</td><td>Body Safety lessons, virtual sessions.</td></tr>
