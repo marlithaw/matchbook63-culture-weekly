@@ -442,6 +442,17 @@ footer .drift{margin-top:0}
 .fl-foot{display:inline-block;background:#B8F5D8;color:#0E2366;font:900 15px var(--b);letter-spacing:.06em;text-transform:uppercase;border-radius:12px;padding:10px 18px}
 @media(max-width:640px){.flyer{padding:26px 18px 22px}.fl-mid{grid-template-columns:1fr}.fl-mid svg.door{width:190px;order:-1}.fl-dates{grid-template-columns:1fr}}
 .calm-ask{margin-top:12px!important;background:#fff;border-left:5px solid var(--red);border-radius:12px;padding:10px 14px;font-size:15.5px}
+/* Winter party */
+.calm12{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 100% 0%,rgba(242,183,5,.25),transparent 60%),linear-gradient(160deg,#EAF3F8,#DCEBF6 60%,#fff)!important;border:3px solid #9CC8FF!important;border-radius:26px!important;padding:26px 24px 22px!important}
+.party-k{display:inline-block;background:#1B3C9E;color:#fff;font:900 12px var(--b);letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:5px 13px}
+.party-t{margin:10px 0 4px;font:900 clamp(34px,6.4vw,56px)/.98 var(--h);color:#0E2366;letter-spacing:-.015em}
+.party-t em{font-style:normal;color:var(--red)}
+.party-t{padding-right:120px}@media(max-width:600px){.party-t{padding-right:64px}}
+.party-s{font:800 clamp(17px,2.6vw,21px) var(--h);color:#1B3C9E;margin:0 0 14px}
+.party-art{position:absolute;top:14px;right:16px;width:120px;height:auto}
+@media(max-width:600px){.party-art{width:74px;top:10px;right:10px}}
+.confetti{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#E21C24 2px,transparent 2.5px),radial-gradient(circle,#F2B705 2px,transparent 2.5px),radial-gradient(circle,#2FA36B 2px,transparent 2.5px),radial-gradient(circle,#3D8BD8 2px,transparent 2.5px);background-size:90px 70px,110px 90px,70px 110px,130px 80px;background-position:10px 20px,50px 5px,30px 60px,80px 40px;opacity:.35}
+.calm12>*:not(.confetti):not(.party-art){position:relative}
 </style>
 </head>
 <body>
@@ -485,7 +496,7 @@ footer .drift{margin-top:0}
 <!-- CULTURE CORNER -->
 <section id="culture-corner"><div class="in">
 <div class="eyebrow">Culture Corner</div>
-<h2>Toys, doors and twelve calm days</h2>
+<h2>Toys, doors and a winter party</h2>
 <div class="tft" id="toys-for-tots">
 <div class="tft-row">
 <svg class="gift" viewBox="0 0 170 170" aria-hidden="true"><ellipse cx="85" cy="160" rx="66" ry="7" fill="#000" opacity=".18"/><rect x="22" y="70" width="126" height="86" rx="10" fill="#fff"/><rect x="14" y="50" width="142" height="30" rx="8" fill="#F2B705"/><rect x="74" y="50" width="22" height="106" fill="#2E8B57"/><path d="M85 50c-10-26-44-34-46-14-2 14 26 16 46 14zM85 50c10-26 44-34 46-14 2 14-26 16-46 14z" fill="#2E8B57" stroke="#1d6b42" stroke-width="3" stroke-linejoin="round"/><circle cx="85" cy="50" r="8" fill="#F2B705" stroke="#b38700" stroke-width="3"/><path d="M34 98h28M108 98h28M34 116h22M114 116h22" stroke="#FFE1E1" stroke-width="5" stroke-linecap="round"/><circle cx="20" cy="20" r="4" fill="#fff"/><circle cx="152" cy="26" r="3" fill="#FFE9A8"/><circle cx="160" cy="70" r="2.5" fill="#fff"/></svg>
@@ -534,12 +545,17 @@ footer .drift{margin-top:0}
 <span class="fl-foot">Some supplies provided · Connect with Mr. Ornelas about materials</span>
 </div>
 
-<div class="calm12">
-<div class="calm12-hd"><h3>Twelve <em>calm</em> days to winter break</h3><span class="rule">No more than <b>2</b> Restorative visits</span></div>
+<div class="calm12" id="winter-party">
+<div class="confetti" aria-hidden="true"></div>
+<svg class="party-art" viewBox="0 0 120 120" aria-hidden="true"><path d="M30 104 52 40l40 46z" fill="#F2B705" stroke="#2A2421" stroke-width="3" stroke-linejoin="round"/><path d="M41 74l10 12M48 56l26 30" stroke="#E21C24" stroke-width="5" stroke-linecap="round"/><path d="M64 30c4-10 14-12 18-4M84 46c10-2 18 6 12 14M44 22c-2-10 6-16 12-10" stroke="#3D8BD8" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="94" cy="22" r="5" fill="#E21C24"/><circle cx="104" cy="78" r="4" fill="#2FA36B"/><path d="M20 26l3 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z" fill="#F2B705"/></svg>
+<span class="party-k">Student celebration</span>
+<h3 class="party-t">The <em>Winter Break</em> Party</h3>
+<p class="party-s">Twelve calm days to get there. One party to celebrate.</p>
+<div class="calm12-hd"><span class="rule">Ticket in: no more than <b>2</b> Restorative visits</span></div>
 <ul class="bulbs" aria-label="The twelve school days from December 2 to December 17">
 <li><i></i><small>Wed<b>2</b></small></li><li><i></i><small>Thu<b>3</b></small></li><li><i></i><small>Fri<b>4</b></small></li><li><i></i><small>Mon<b>7</b></small></li><li><i></i><small>Tue<b>8</b></small></li><li><i></i><small>Wed<b>9</b></small></li><li><i></i><small>Thu<b>10</b></small></li><li><i></i><small>Fri<b>11</b></small></li><li><i></i><small>Mon<b>14</b></small></li><li><i></i><small>Tue<b>15</b></small></li><li><i></i><small>Wed<b>16</b></small></li><li class="last"><i></i><small>Thu<b>17</b></small></li>
 </ul>
-<p>A student celebration closes out the semester. Students with no more than two Restorative Room visits through Thursday, December 17 earn a spot. It pairs with this week’s Morning Meeting: notice the spark, cool down first, make the strong choice. Name it out loud when students do.</p>
+<p>A fun winter party for students closes out the semester before break. Students with no more than two Restorative Room visits from December 2 through Thursday, December 17 earn their spot. It pairs with this week’s Morning Meeting: notice the spark, cool down first, make the strong choice. Name it out loud when students do.</p>
 <p class="calm-ask"><b>Teachers:</b> please make sure every classroom reflection worksheet is completed. Complete worksheets keep the list of students who earn the celebration accurate.</p>
 </div>
 
