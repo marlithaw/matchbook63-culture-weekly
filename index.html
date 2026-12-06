@@ -415,6 +415,32 @@ footer .drift{margin-top:0}
 .tft-steps a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:620px){.tft{padding:22px 20px}.tft-row{grid-template-columns:1fr}.tft svg.gift{width:110px}.tft-steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.tft a.big{transition:none}}
+/* Door contest flyer */
+.flyer{position:relative;overflow:hidden;border-radius:28px;margin:0 0 26px;padding:34px 30px 28px;color:#fff;text-align:center;background:radial-gradient(60% 50% at 85% 10%,rgba(150,200,255,.35),transparent 60%),radial-gradient(50% 40% at 10% 90%,rgba(140,230,210,.25),transparent 60%),linear-gradient(180deg,#0E2366 0%,#1B3C9E 55%,#5C86E0 100%);box-shadow:0 24px 50px -24px rgba(14,35,102,.9)}
+.flyer .fl-snow{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,rgba(255,255,255,.8) 1.5px,transparent 2px),radial-gradient(circle,rgba(255,255,255,.5) 1px,transparent 1.5px);background-size:46px 46px,23px 23px;background-position:0 0,11px 17px;opacity:.5}
+.flyer>*{position:relative}
+.fl-k{display:inline-block;background:#FFE9A8;color:#0E2366;font:900 13px var(--b);letter-spacing:.16em;text-transform:uppercase;border-radius:999px;padding:6px 16px}
+.fl-t{margin:16px 0 4px;font-family:var(--h);font-weight:900;line-height:.92;letter-spacing:-.02em}
+.fl-t span{display:block}
+.fl-t .a{font-size:clamp(34px,6.5vw,58px);color:#fff}
+.fl-t .b{font-size:clamp(50px,11vw,104px);background:linear-gradient(90deg,#B8F5D8,#9CC8FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fl-t .c{font-size:clamp(42px,9vw,86px);color:#fff}
+.fl-sub{font:900 clamp(20px,3.4vw,28px) var(--h);color:#B8F5D8;letter-spacing:.04em;text-transform:uppercase;margin:12px 0 8px}
+.fl-lede{font-size:18px;color:#FFE9A8;max-width:46ch;margin:0 auto 22px}
+.fl-mid{display:grid;grid-template-columns:1fr 210px 1fr;gap:20px;align-items:center;margin:6px 0 22px}
+.fl-mid svg.door{width:210px;height:auto;margin:0 auto}
+.fl-box{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);border-radius:20px;padding:18px 16px}
+.fl-box h4{margin:0 0 8px;font:900 13px var(--b);letter-spacing:.14em;text-transform:uppercase;color:#B8F5D8}
+.fl-box b{display:block;font:900 clamp(22px,3vw,30px)/1.1 var(--h);color:#fff}
+.fl-box span{display:block;font-size:15px;color:#e7eeff;margin-top:6px;line-height:1.4}
+.fl-dates{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.fl-dates>div{background:#fff;color:var(--ink);border-radius:18px;padding:14px 12px}
+.fl-dates small{display:block;font:900 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:#1B3C9E}
+.fl-dates b{display:block;font:900 clamp(22px,3.4vw,30px)/1.05 var(--h);margin:4px 0}
+.fl-dates span{display:block;font-size:14px;color:var(--soft)}
+.fl-dates .win{background:linear-gradient(135deg,#FFF6DC,#FFE9A8)}
+.fl-foot{display:inline-block;background:#B8F5D8;color:#0E2366;font:900 15px var(--b);letter-spacing:.06em;text-transform:uppercase;border-radius:12px;padding:10px 18px}
+@media(max-width:640px){.flyer{padding:26px 18px 22px}.fl-mid{grid-template-columns:1fr}.fl-mid svg.door{width:190px;order:-1}.fl-dates{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -475,8 +501,14 @@ footer .drift{margin-top:0}
 <div><b>Weekends</b><span>Sorting happens on weekends. <a href="https://docs.google.com/spreadsheets/d/1oj24r7HYCyPHwTniR9rTj0kaSzHxKb-U4eLdKXF0iak/edit?usp=sharing">Prep role sign-up</a>; connect with Mr. Ornelas for details.</span></div>
 </div>
 </div>
-<div class="door-hero">
-<span class="flake" style="top:8px;right:22px" aria-hidden="true">&#10052;</span><span class="flake" style="bottom:-8px;right:38%;font-size:44px" aria-hidden="true">&#10052;</span>
+<div class="flyer" id="door-contest">
+<div class="fl-snow" aria-hidden="true"></div>
+<span class="fl-k">Student Council and staff vote</span>
+<h3 class="fl-t"><span class="a">Holiday Door</span><span class="b">Decoration</span><span class="c">Contest</span></h3>
+<div class="fl-sub">Stand out. Win big.</div>
+<p class="fl-lede">Bring the festive spirit back into Matchbook. Pick a theme or collage it: how each class decorates its door is up to the class.</p>
+<div class="fl-mid">
+<div class="fl-box"><h4>The prize</h4><b>Pizza or wings party</b><span>The first week back from winter break.</span></div>
 <svg class="door" viewBox="0 0 200 230" aria-hidden="true">
 <path d="M24 60a76 76 0 0 1 152 0v162H24z" fill="#E8D3B0"/>
 <path d="M40 64a60 60 0 0 1 120 0z" fill="#16343F"/><path d="M100 4v60M52 40l48 24 48-24" stroke="#C9AC80" stroke-width="5" fill="none"/>
@@ -491,17 +523,14 @@ footer .drift{margin-top:0}
 <path d="M34 62v12M56 62v18M80 62v9M120 62v14M144 62v10M166 62v16" stroke="#CFE3EE" stroke-width="5" stroke-linecap="round"/>
 <ellipse cx="100" cy="224" rx="88" ry="7" fill="#fff" opacity=".85"/>
 </svg>
-<div>
-<div class="tagline">Holiday Door Decoration Contest</div>
-<h3>Stand out. Win big.</h3>
-<p>Pick a theme or collage it; how each door is decorated is up to the class. Student Council and staff vote for their favorites.</p>
-<div class="prize-row"><span>&#127942; <b>2</b> winners: one elementary, one middle school</span><span>&#127829; Pizza or wings party the first week back</span></div>
+<div class="fl-box"><h4>Two winners</h4><b>1 elementary<br>1 middle school</b><span>One door wins in each.</span></div>
 </div>
+<div class="fl-dates">
+<div><small>Now through Dec 16</small><b>Decorate</b><span>Doors go up all week.</span></div>
+<div><small>Wednesday, Dec 16</small><b>Final count</b><span>Student Council and staff votes are tallied.</span></div>
+<div class="win"><small>Thursday, Dec 17</small><b>Winners announced</b><span>On Morning Announcements.</span></div>
 </div>
-<div class="path3">
-<div><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M8 38 30 16l6 6-22 22H8z" fill="#FFE9A8" stroke="#2A2421" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 16l4-4a4 4 0 0 1 6 6l-4 4" fill="#E21C24" stroke="#2A2421" stroke-width="2.5"/><circle cx="12" cy="10" r="3" fill="#F2B705"/><circle cx="38" cy="36" r="2.5" fill="#2FA36B"/></svg><small>Now through Dec 16</small><b>Decorate</b><span>Some supplies are provided. Connect with Mr. Ornelas about materials.</span></div>
-<div><svg viewBox="0 0 46 46" aria-hidden="true"><rect x="8" y="20" width="30" height="20" rx="3" fill="#EAF3F8" stroke="#2A2421" stroke-width="2.5"/><path d="M14 20V8h18v12" fill="#fff" stroke="#2A2421" stroke-width="2.5"/><path d="M18 14l3 3 6-6" stroke="#1E8A4C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 28h18" stroke="#2A2421" stroke-width="2.5" stroke-linecap="round"/></svg><small>Wed 12/16</small><b>Final vote count</b><span>Student Council and staff votes are tallied.</span></div>
-<div class="win"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M14 6h18v10a9 9 0 0 1-18 0z" fill="#F2B705" stroke="#2A2421" stroke-width="2.5"/><path d="M14 9H8a6 6 0 0 0 6 7M32 9h6a6 6 0 0 1-6 7M23 25v8M15 40h16M17 33h12v7H17z" stroke="#2A2421" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M23 10l1.5 3 3.3.4-2.4 2.3.6 3.3-3-1.6-3 1.6.6-3.3-2.4-2.3 3.3-.4z" fill="#fff"/></svg><small>Thu 12/17</small><b>Winners announced</b><span>On Morning Announcements.</span></div>
+<span class="fl-foot">Some supplies provided · Connect with Mr. Ornelas about materials</span>
 </div>
 
 <div class="calm12">
